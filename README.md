@@ -1,6 +1,6 @@
 # k-audio-device
 
-K1556 · 音频设备枚举 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1556 · 音频设备枚举 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 音频设备端点枚举与能力匹配器，按输入/输出方向、采样率与最大声道过滤可用设备并选中默认设备。
 
@@ -11,7 +11,7 @@ K1556 · 音频设备枚举 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import audio_device;`：
 
 ```sh
-k add kense-labs/k-audio-device --version "^0.1.0"
+k add kense-labs/k-audio-device --version "^0.1.1"
 k lock
 k audit
 ```
