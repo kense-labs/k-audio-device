@@ -1,7 +1,7 @@
 namespace audio_device;
 
 import std;
-import .internal.core;
+import .internal.audio_device_core;
 
 struct DeviceQuery {
     direction:   i64 = 1,
@@ -34,7 +34,7 @@ fn list_devices(req: DeviceQuery&) -> DeviceList {
     if req.sample_rate <= 0 {
         return DeviceList { ok: false, rc: 2, .. };
     }
-    let cnt = core::count_matching(req.direction, req.channels, req.sample_rate);
+    let cnt = audio_device_core::count_matching(req.direction, req.channels, req.sample_rate);
     if cnt == 0 {
         return DeviceList { ok: false, rc: 3, .. };
     }

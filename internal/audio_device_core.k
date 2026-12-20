@@ -1,4 +1,4 @@
-namespace core;
+namespace audio_device_core;
 
 import std;
 
