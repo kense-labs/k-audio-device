@@ -2,7 +2,7 @@
   "scope": "纯 K 音频设备端点枚举与能力匹配器，按输入/输出方向、采样率与最大声道过滤可用设备并选中默认设备。",
   "domain": "请求方向(0/1/2)、请求采样率与声道数共 24 组设备枚举验证。",
   "mutant": [
-    "    if req.channels <= 0 || req.channels > 8 {",
-    "    if req.channels <= 0 || req.channels > 16 {"
+    "    if cnt == 0 {",
+    "    if false {"
   ]
 }
