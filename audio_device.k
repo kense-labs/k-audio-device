@@ -16,7 +16,7 @@ struct DeviceList {
     default_id:    i64  = -1,
 }
 
-fn device_diagnostic(rc: i64) -> const u8[:] {
+inline fn device_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_device_direction"; }
     if rc == 2 { return "invalid_audio_format_query"; }
@@ -24,7 +24,7 @@ fn device_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn list_devices(req: DeviceQuery&) -> DeviceList {
+inline fn list_devices(req: DeviceQuery&) -> DeviceList {
     if req.direction != 0 && req.direction != 1 {
         return DeviceList { ok: false, rc: 1, .. };
     }
